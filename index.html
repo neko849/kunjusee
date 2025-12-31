@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miss You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+    transition: background 0.6s ease;
+    color: #333;
+}
+
+/* Background Picker */
+.bg-control {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    background: white;
+    padding: 10px;
+    border-radius: 18px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* Hero */
+.hero {
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: linear-gradient(
+        rgba(255,77,136,0.85),
+        rgba(255,105,180,0.85)
+    );
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 70px;
+}
+
+/* Content */
+.content {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.content p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Love Divider */
+.divider {
+    text-align: center;
+    font-size: 26px;
+    margin: 40px 0;
+    color: #ff4d88;
+}
+
+/* Love Note Cards */
+.love-note {
+    background: rgba(255,255,255,0.65);
+    padding: 25px;
+    border-radius: 22px;
+    text-align: center;
+    font-style: italic;
+    margin: 40px 0;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+/* Special paragraphs */
+#p1, #p2 {
+    background: rgba(255,255,255,0.55);
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+/* Images */
+.images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.images img {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Proposal */
+.proposal {
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255,255,255,0.4);
+}
+
+.proposal h2 {
+    color: #ff4d88;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.buttons button {
+    padding: 15px 35px;
+    font-size: 18px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.yes {
+    background: #ff4d88;
+    color: white;
+}
+
+.no {
+    background: #999;
+    color: white;
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.popup-box {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+footer {
+    background: #ff4d88;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-control">
+    <label>💖 Change Background</label><br>
+    <input type="color" onchange="changeBg(this.value)">
+</div>
+
+<section class="hero">
+    <h1>Miss You ❤️</h1>
+</section>
+
+<div class="content">
+
+<img src="love1.jpeg" style="display:block;margin:auto;border-radius:20px;width:240px;">
+
+<div class="love-note">
+💌 “Some people arrive quietly… and end up meaning everything.”
+</div>
+
+<p>
+I don’t really know how to explain this, but I’ll try—because you deserve to know.
+You walked into my life so casually, and without even trying, you became something I never expected.
+</p>
+
+<div class="divider">💖 ✨ 💖</div>
+
+<p>
+This past year taught me many lessons, but the most important one is how powerful love can be when it is real.
+Happy New Year, my love and my everything in one.
+</p>
+
+<div class="love-note">
+🌸 “If I had to choose again, I’d still choose you — every time.”
+</div>
+
+<p id="p1">
+Your smile is so beautiful.<br>
+It brightens my whole world.<br><br>
+With all my heart,<br>
+Your dearest love;
+</p>
+
+<div class="divider">💞 💫 💞</div>
+
+<p id="p2">
+In a world full of noise, you became the quiet I needed.<br><br>
+Forever thankful,<br>
+Your Dearest love!!
+</p>
+
+<div class="love-note">
+💗 “Loving you feels like home.”
+</div>
+
+<div class="images">
+    <img src="love1.jpeg">
+    <img src="love2.jpeg">
+    <img src="love3.jpeg">
+    <img src="love4.jpeg">
+</div>
+
+</div>
+
+<section class="proposal">
+    <h2>Will You Marry Me? 💍</h2>
+    <div class="buttons">
+        <button class="yes" onclick="yesAnswer()">YES 💖</button>
+        <button class="no" onclick="noAnswer()">NO 🙈</button>
+    </div>
+</section>
+
+<div class="popup" id="popup">
+    <div class="popup-box">
+        <h3 id="popupText"></h3>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<footer>
+    <p>Made with infinite ❤️</p>
+</footer>
+
+<script>
+function changeBg(color) {
+    document.body.style.background = color;
+}
+
+function yesAnswer() {
+    document.getElementById("popupText").innerHTML =
+        "💍💖 Yayyy! You just made my heart the happiest 🥹✨ Forever starts now ♾️💕";
+    document.getElementById("popup").style.display = "flex";
+}
+
+function noAnswer() {
+    document.getElementById("popupText").innerHTML =
+        "It’s okay 🥺💔 My love for you will never change 🌸";
+    document.getElementById("popup").style.display = "flex";
+}
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
